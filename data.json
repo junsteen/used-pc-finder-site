@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 20:08:53+09:00",
+  "generated_at": "2026-11-30 08:08:53+09:00",
   "correction_url": "https://github.com/junsteen/used-pc-finder-site/issues/new?template=correction.yml",
   "request_queue": {
     "open": [],
@@ -2817,35 +2817,6 @@
     {
       "source": "dospara",
       "source_label": "ドスパラ",
-      "listing_id": "MC24508",
-      "watch_name": "rtx5080_pc",
-      "spec_id": "geforce_rtx5080",
-      "shop_id": "dospara",
-      "category": "pc",
-      "model_slug": null,
-      "model_name": null,
-      "chassis_gpu_fit": "unknown",
-      "model_maker": null,
-      "parsed": {},
-      "title": "GALLERIA NMC9L-R58-H6 Adobe Creative Cloud推奨モデル",
-      "price_yen": 574980,
-      "url": "https://www.dospara.co.jp/TC489/MC24508.html",
-      "is_affiliate": false,
-      "condition_rank": null,
-      "condition": "new",
-      "shipping": null,
-      "shipping_label": "—",
-      "observed_at": "2026-11-28 23:00:10",
-      "price_history": [
-        {
-          "price_yen": 574980,
-          "observed_at": "2026-11-28 23:00:10"
-        }
-      ]
-    },
-    {
-      "source": "dospara",
-      "source_label": "ドスパラ",
       "listing_id": "MC24509",
       "watch_name": "rtx5080_pc",
       "spec_id": "geforce_rtx5080",
@@ -3041,6 +3012,80 @@
         {
           "price_yen": 24981,
           "observed_at": "2026-11-20 04:06:53"
+        }
+      ]
+    },
+    {
+      "source": "pc_koubou",
+      "source_label": "パソコン工房",
+      "listing_id": "1246070",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": "pc_koubou",
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {},
+      "title": "LEVEL-R785-R97X-VKX [RGB Build]",
+      "price_yen": 629800,
+      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1246070",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": null,
+      "shipping_label": "—",
+      "observed_at": "2026-11-29 23:00:22",
+      "price_history": [
+        {
+          "price_yen": 629800,
+          "observed_at": "2026-11-29 23:00:22"
+        }
+      ]
+    },
+    {
+      "source": "pc_koubou",
+      "source_label": "パソコン工房",
+      "listing_id": "1246072",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": "pc_koubou",
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {},
+      "title": "LEVEL-R785-LCR98D-VKX [RGB Build]",
+      "price_yen": 684800,
+      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1246072",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": null,
+      "shipping_label": "—",
+      "observed_at": "2026-11-28 23:00:20",
+      "price_history": [
+        {
+          "price_yen": 529800,
+          "observed_at": "2026-09-12 13:29:16"
+        },
+        {
+          "price_yen": 499800,
+          "observed_at": "2026-10-04 04:00:25"
+        },
+        {
+          "price_yen": 529800,
+          "observed_at": "2026-11-08 04:00:31"
+        },
+        {
+          "price_yen": 609800,
+          "observed_at": "2026-11-09 11:00:24"
+        },
+        {
+          "price_yen": 684800,
+          "observed_at": "2026-11-28 23:00:20"
         }
       ]
     },
@@ -3733,7 +3778,7 @@
     {
       "source": "pc_koubou",
       "source_label": "パソコン工房",
-      "listing_id": "1275890",
+      "listing_id": "1275889",
       "watch_name": "rtx5080_pc",
       "spec_id": "geforce_rtx5080",
       "shop_id": "pc_koubou",
@@ -3743,9 +3788,9 @@
       "chassis_gpu_fit": "unknown",
       "model_maker": null,
       "parsed": {},
-      "title": "LEVEL-R776-144F-VK1X",
-      "price_yen": 574800,
-      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1275890",
+      "title": "LEVEL-R776-144F-VKX",
+      "price_yen": 524800,
+      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1275889",
       "is_affiliate": false,
       "condition_rank": null,
       "condition": "new",
@@ -3754,8 +3799,78 @@
       "observed_at": "2026-11-26 04:00:20",
       "price_history": [
         {
-          "price_yen": 574800,
+          "price_yen": 524800,
           "observed_at": "2026-11-26 04:00:20"
+        }
+      ]
+    },
+    {
+      "source": "pc_koubou",
+      "source_label": "パソコン工房",
+      "listing_id": "1278717",
+      "watch_name": "rtx3060_12gb_pc",
+      "spec_id": "geforce_rtx3060_12gb",
+      "shop_id": "pc_koubou",
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 5700G",
+        "memory_gb": 16,
+        "os": "Windows 11 Home",
+        "gpu": "RTX 3060",
+        "vram_gb": 12
+      },
+      "title": "Lenovo  〔中古〕Lenovo Legion T5-26A/Ryzen 7 5700G/DDR4 16GB/256GB SSD + 2TB HDD/GeForce RTX 3060 12GB/Windows 11 Home(本体のみ)(中古保証3ヶ月間)",
+      "price_yen": 99980,
+      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1278717",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": null,
+      "shipping_label": "—",
+      "observed_at": "2026-11-18 23:02:10",
+      "price_history": [
+        {
+          "price_yen": 99980,
+          "observed_at": "2026-11-18 23:02:10"
+        }
+      ]
+    },
+    {
+      "source": "pc_koubou",
+      "source_label": "パソコン工房",
+      "listing_id": "1278964",
+      "watch_name": "rtx3060_12gb_pc",
+      "spec_id": "geforce_rtx3060_12gb",
+      "shop_id": "pc_koubou",
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 3700X",
+        "memory_gb": 16,
+        "os": "Windows 11 Pro",
+        "gpu": "RTX 3060",
+        "vram_gb": 12
+      },
+      "title": "THIRDWAVE  〔中古〕XA7R-R36 Ryzen 7 3700X/DDR4 16GB/1TB M.2 SSD/GeForce RTX 3060 12GB/Windows 11 Pro (MAR) (本体のみ)(中古保証3ヶ月間)",
+      "price_yen": 99980,
+      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1278964",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": null,
+      "shipping_label": "—",
+      "observed_at": "2026-11-18 23:02:10",
+      "price_history": [
+        {
+          "price_yen": 99980,
+          "observed_at": "2026-11-18 23:02:10"
         }
       ]
     },
@@ -3785,6 +3900,41 @@
         {
           "price_yen": 19980,
           "observed_at": "2026-11-27 11:04:34"
+        }
+      ]
+    },
+    {
+      "source": "pc_koubou",
+      "source_label": "パソコン工房",
+      "listing_id": "1280215",
+      "watch_name": "rtx3060_12gb_pc",
+      "spec_id": "geforce_rtx3060_12gb",
+      "shop_id": "pc_koubou",
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 5 3600XT",
+        "memory_gb": 16,
+        "os": "Windows 11 Pro",
+        "gpu": "RTX 3060",
+        "vram_gb": 12
+      },
+      "title": "mouse  〔中古〕BTO DeskPC Ryzen 5 3600XT/DDR4 16GB/500GB M.2 SSD/GeForce RTX 3060 12GB/Windows 11 Pro(MAR)(本体のみ)(中古保証3ヶ月間)",
+      "price_yen": 89980,
+      "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1280215",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": null,
+      "shipping_label": "—",
+      "observed_at": "2026-11-25 23:01:54",
+      "price_history": [
+        {
+          "price_yen": 89980,
+          "observed_at": "2026-11-25 23:01:54"
         }
       ]
     },
@@ -5216,56 +5366,6 @@
     {
       "source": "rakuten",
       "source_label": "楽天市場",
-      "listing_id": "jyunntenn:10000148",
-      "watch_name": "optiplex_3070",
-      "spec_id": "optiplex_3070",
-      "shop_id": null,
-      "category": "pc",
-      "model_slug": "dell-optiplex-3070micro",
-      "model_name": "OptiPlex 3070MICRO",
-      "chassis_gpu_fit": "no",
-      "model_maker": "Dell",
-      "parsed": {
-        "cpu": "Core i3（第9世代）",
-        "cpu_generation": 9,
-        "memory_gb": 8,
-        "storage": "SSD 256GB"
-      },
-      "title": "【全商品10%OFF】【超小型ミニPC】中古 デスクトップパソコン Dell OptiPlex 3070 Micro Win11公式対応 第9世代 Core i3 メモリ 8GB/16GB 高速SSD 256GB/512GB 2画面出力対応 HDMI DP WPS搭載 Wi-Fi 手のひらサイズ 初期設定済 すぐ使える テレワーク 事務用 中古PC",
-      "price_yen": 26800,
-      "url": "https://hb.afl.rakuten.co.jp/hgc/g00upk3o.2lytq8da.g00upk3o.2lytr8b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyunntenn%2Fjt-dl-3070-m-i3-9th%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyunntenn%2Fi%2F10000148%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
-      "is_affiliate": true,
-      "condition_rank": null,
-      "condition": "used",
-      "shipping": "送料込み",
-      "shipping_label": "送料込み",
-      "observed_at": "2026-11-27 04:06:41",
-      "price_history": [
-        {
-          "price_yen": 26500,
-          "observed_at": "2026-09-14 04:10:20"
-        },
-        {
-          "price_yen": 24800,
-          "observed_at": "2026-09-28 11:08:57"
-        },
-        {
-          "price_yen": 26800,
-          "observed_at": "2026-11-17 23:07:46"
-        },
-        {
-          "price_yen": 24120,
-          "observed_at": "2026-11-26 04:06:41"
-        },
-        {
-          "price_yen": 26800,
-          "observed_at": "2026-11-27 04:06:41"
-        }
-      ]
-    },
-    {
-      "source": "rakuten",
-      "source_label": "楽天市場",
       "listing_id": "jyunntenn:10000150",
       "watch_name": "optiplex_3070",
       "spec_id": "optiplex_3070",
@@ -5421,37 +5521,6 @@
         {
           "price_yen": 25920,
           "observed_at": "2026-11-26 04:04:11"
-        }
-      ]
-    },
-    {
-      "source": "rakuten",
-      "source_label": "楽天市場",
-      "listing_id": "mediacover:10005115",
-      "watch_name": "bare_desktop_for_gpu",
-      "spec_id": null,
-      "shop_id": null,
-      "category": "pc",
-      "model_slug": "dell-optiplex-9030",
-      "model_name": "OptiPlex 9030",
-      "chassis_gpu_fit": "unknown",
-      "model_maker": "Dell",
-      "parsed": {
-        "cpu": "Core i5"
-      },
-      "title": "保護フィルム Dell OptiPlex 9030 AIO Core i5 [23インチ] 対応 互換品 フィルム アンチグレア 非光沢 液晶保護 画面保護",
-      "price_yen": 3531,
-      "url": "https://hb.afl.rakuten.co.jp/hgc/g00s30fo.2lytqd27.g00s30fo.2lytr157/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediacover%2Fmat-k0000669766%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediacover%2Fi%2F10005115%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
-      "is_affiliate": true,
-      "condition_rank": null,
-      "condition": "used",
-      "shipping": "送料別",
-      "shipping_label": "送料別",
-      "observed_at": "2026-11-25 04:02:00",
-      "price_history": [
-        {
-          "price_yen": 3531,
-          "observed_at": "2026-11-25 04:02:00"
         }
       ]
     },
@@ -6898,40 +6967,6 @@
     {
       "source": "rakuten",
       "source_label": "楽天市場",
-      "listing_id": "pc-r-cube:10016598",
-      "watch_name": "bare_desktop_for_gpu",
-      "spec_id": null,
-      "shop_id": null,
-      "category": "pc",
-      "model_slug": "dell-optiplex-5070",
-      "model_name": "OptiPlex 5070",
-      "chassis_gpu_fit": "unknown",
-      "model_maker": "Dell",
-      "parsed": {
-        "cpu": "Core i3-9100",
-        "cpu_generation": 9,
-        "memory_gb": 8,
-        "storage": "HDD 500GB"
-      },
-      "title": "DELL OptiPlex 5070 Tower【Core i3-9100/メモリ8GB(DDR4)/HDD 500GB/DVD-RW/Win11Pro-64bit/無線LAN/Bluetooth】中古/送料無料 ※沖縄、離島を除く",
-      "price_yen": 14800,
-      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qew0o.2lytq65b.g00qew0o.2lytr785/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-r-cube%2F116811118%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-r-cube%2Fi%2F10016598%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
-      "is_affiliate": true,
-      "condition_rank": null,
-      "condition": "used",
-      "shipping": "送料込み",
-      "shipping_label": "送料込み",
-      "observed_at": "2026-11-29 11:02:03",
-      "price_history": [
-        {
-          "price_yen": 14800,
-          "observed_at": "2026-11-29 11:02:03"
-        }
-      ]
-    },
-    {
-      "source": "rakuten",
-      "source_label": "楽天市場",
       "listing_id": "pc1s:10515274",
       "watch_name": "optiplex_3070",
       "spec_id": "optiplex_3070",
@@ -7410,18 +7445,22 @@
         "os": "Windows 11 Pro"
       },
       "title": "【中古】 DELL OptiPlex 3070 SFF 0930 CPUCore i5 9500 / 3.0GHz メモリ8GB SSD256GB OSWindows 11 Pro",
-      "price_yen": 32500,
+      "price_yen": 32800,
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00pstqo.2lytq497.g00pstqo.2lytr347/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fujmacs%2F935096%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fujmacs%2Fi%2F10059126%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
       "is_affiliate": true,
       "condition_rank": null,
       "condition": "used",
       "shipping": "送料込み",
       "shipping_label": "送料込み",
-      "observed_at": "2026-11-28 23:06:39",
+      "observed_at": "2026-11-29 23:06:43",
       "price_history": [
         {
           "price_yen": 32500,
           "observed_at": "2026-11-28 23:06:39"
+        },
+        {
+          "price_yen": 32800,
+          "observed_at": "2026-11-29 23:06:43"
         }
       ]
     },
@@ -8698,7 +8737,7 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
-      "listing_id": "aqua-light_21931",
+      "listing_id": "aqua-light_21908",
       "watch_name": "bare_desktop_for_gpu",
       "spec_id": null,
       "shop_id": null,
@@ -8714,19 +8753,19 @@
         "storage": "HDD 500GB",
         "os": "Windows 10 Pro"
       },
-      "title": "Windows10 Pro 64bit EPSON Endeavor AT10 Core i5-7500 3.4GHz メモリー 8GB HDD 500GB(SATA) 光学ドライブ不良 筐体黄ばみあり",
-      "price_yen": 13800,
-      "url": "https://store.shopping.yahoo.co.jp/aqua-light/21931.html",
+      "title": "Windows10 Pro 64bit EPSON Endeavor AT10 Core i5-7500 3.4GHz メモリー 8GB HDD 500GB(SATA) DVDマルチ 本体のみ",
+      "price_yen": 15800,
+      "url": "https://store.shopping.yahoo.co.jp/aqua-light/21908.html",
       "is_affiliate": false,
       "condition_rank": null,
       "condition": "used",
       "shipping": "送料無料",
       "shipping_label": "送料無料",
-      "observed_at": "2026-08-22 17:53:25",
+      "observed_at": "2026-10-02 23:02:52",
       "price_history": [
         {
-          "price_yen": 13800,
-          "observed_at": "2026-08-22 17:53:25"
+          "price_yen": 15800,
+          "observed_at": "2026-10-02 23:02:52"
         }
       ]
     },
@@ -9435,6 +9474,46 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "buxton-web_i149kf-g508n-m",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i9-14900KF",
+        "cpu_generation": 14,
+        "memory_gb": 32,
+        "storage": "SSD 1TB",
+        "gpu": "RTX 5080",
+        "vram_gb": 32
+      },
+      "title": "ゲーミングPC RTX5080 Core i9-14900KF メモリ32GB SSD1TB Z790 240mm水冷 BTO デスクトップ",
+      "price_yen": 619700,
+      "url": "https://store.shopping.yahoo.co.jp/buxton-web/i149kf-g508n-m.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-22 23:00:06",
+      "price_history": [
+        {
+          "price_yen": 583200,
+          "observed_at": "2026-10-06 11:00:11"
+        },
+        {
+          "price_yen": 619700,
+          "observed_at": "2026-11-22 23:00:06"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "buxton-web_i265f-g508n-m",
       "watch_name": "rtx5080_pc",
       "spec_id": "geforce_rtx5080",
@@ -10086,41 +10165,6 @@
         {
           "price_yen": 22380,
           "observed_at": "2026-09-04 11:05:37"
-        }
-      ]
-    },
-    {
-      "source": "yahoo_shopping",
-      "source_label": "Yahoo!ショッピング",
-      "listing_id": "etrend-y_1296769",
-      "watch_name": "optiplex_3060",
-      "spec_id": "optiplex_3060",
-      "shop_id": null,
-      "category": "pc",
-      "model_slug": "dell-optiplex-3060micro",
-      "model_name": "OptiPlex 3060MICRO",
-      "chassis_gpu_fit": "low_profile",
-      "model_maker": "Dell",
-      "parsed": {
-        "cpu": "Core i5-8500T",
-        "cpu_generation": 8,
-        "memory_gb": 16,
-        "storage": "SSD 256GB",
-        "os": "Windows 10 Pro"
-      },
-      "title": "スリムデスクトップPC DELL ★中古パソコン・Aランク★D10U003 [OptiPlex 3060 Micro(i5-8500T 16GB SSD256GB Windows10Pro 30日保証)]",
-      "price_yen": 25580,
-      "url": "https://store.shopping.yahoo.co.jp/etrend-y/1296769.html",
-      "is_affiliate": false,
-      "condition_rank": null,
-      "condition": "used",
-      "shipping": "送料無料",
-      "shipping_label": "送料無料",
-      "observed_at": "2026-09-12 13:43:26",
-      "price_history": [
-        {
-          "price_yen": 25580,
-          "observed_at": "2026-09-12 13:43:26"
         }
       ]
     },
@@ -13844,6 +13888,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "junkworld-premium_20007327",
+      "watch_name": "optiplex_3060",
+      "spec_id": "optiplex_3060",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3060sff",
+      "model_name": "OptiPlex 3060SFF",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5（第8世代）",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "os": "Windows 11"
+      },
+      "title": "6ヶ月保証 DELL OptiPlex 3060 SFF デスクトップパソコン 第8世代 Core i5 単体 Windows11 64bit HDMI メモリ8GB 高速 SSD WiFi 中古 20007327",
+      "price_yen": 27800,
+      "url": "https://store.shopping.yahoo.co.jp/junkworld-premium/20007327.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-08 04:06:00",
+      "price_history": [
+        {
+          "price_yen": 27800,
+          "observed_at": "2026-11-08 04:06:00"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "junkworld-premium_4021381",
       "watch_name": "endeavor_st190e",
       "spec_id": "endeavor_st190e",
@@ -14382,40 +14460,6 @@
         {
           "price_yen": 14800,
           "observed_at": "2026-11-08 04:07:18"
-        }
-      ]
-    },
-    {
-      "source": "yahoo_shopping",
-      "source_label": "Yahoo!ショッピング",
-      "listing_id": "junkworld-webshop_1233922",
-      "watch_name": "optiplex_3070",
-      "spec_id": "optiplex_3070",
-      "shop_id": null,
-      "category": "pc",
-      "model_slug": "dell-optiplex-3070sff",
-      "model_name": "OptiPlex 3070SFF",
-      "chassis_gpu_fit": "low_profile",
-      "model_maker": "Dell",
-      "parsed": {
-        "cpu": "Core i5（第9世代）",
-        "cpu_generation": 9,
-        "memory_gb": 8,
-        "os": "Windows 11"
-      },
-      "title": "デスクトップパソコン DELL OPTIPLEX 3070 SFF 中古 2018年モデル 単体 Windows11 64bit 第9世代 Core i5 メモリ8GB 高速 SSD 1233922",
-      "price_yen": 29800,
-      "url": "https://store.shopping.yahoo.co.jp/junkworld-webshop/1233922.html",
-      "is_affiliate": false,
-      "condition_rank": null,
-      "condition": "used",
-      "shipping": "送料無料",
-      "shipping_label": "送料無料",
-      "observed_at": "2026-09-30 23:08:37",
-      "price_history": [
-        {
-          "price_yen": 29800,
-          "observed_at": "2026-09-30 23:08:37"
         }
       ]
     },
@@ -16380,6 +16424,41 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "nbfixer_4bverterw",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 9 9950X",
+        "memory_gb": 32,
+        "storage": "SSD 1TB",
+        "os": "Windows 11 Home",
+        "gpu": "RTX 5080"
+      },
+      "title": "ゲーミングPC Ryzen 9 9950X3D / RTX5080 / メモリ32GB / SSD 1TB / Windows11 home / ゲーミングパソコン / パソコン / デスクトップPC / 新品 / H26",
+      "price_yen": 682000,
+      "url": "https://store.shopping.yahoo.co.jp/nbfixer/4bverterw.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-11 04:00:09",
+      "price_history": [
+        {
+          "price_yen": 682000,
+          "observed_at": "2026-11-11 04:00:09"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "nbfixer_6n34bewvt",
       "watch_name": "rtx5080_pc",
       "spec_id": "geforce_rtx5080",
@@ -16531,6 +16610,49 @@
         },
         {
           "price_yen": 620000,
+          "observed_at": "2026-11-08 04:00:14"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "nbfixer_z4b4byuce",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 9800X",
+        "memory_gb": 32,
+        "storage": "SSD 1TB",
+        "os": "Windows 11 Home",
+        "gpu": "RTX 5080"
+      },
+      "title": "ゲーミングPC Ryzen 7 9800X3D / RTX5080 / メモリ32GB / SSD 1TB / Windows11 home / ゲーミングパソコン / パソコン / デスクトップPC / 新品 / P30",
+      "price_yen": 645000,
+      "url": "https://store.shopping.yahoo.co.jp/nbfixer/z4b4byuce.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-08 04:00:14",
+      "price_history": [
+        {
+          "price_yen": 545000,
+          "observed_at": "2026-09-09 04:00:04"
+        },
+        {
+          "price_yen": 548000,
+          "observed_at": "2026-10-02 23:00:08"
+        },
+        {
+          "price_yen": 645000,
           "observed_at": "2026-11-08 04:00:14"
         }
       ]
@@ -17269,40 +17391,6 @@
         {
           "price_yen": 26300,
           "observed_at": "2026-09-03 23:04:57"
-        }
-      ]
-    },
-    {
-      "source": "yahoo_shopping",
-      "source_label": "Yahoo!ショッピング",
-      "listing_id": "pon-junkshop_545267793",
-      "watch_name": "optiplex_3060",
-      "spec_id": "optiplex_3060",
-      "shop_id": null,
-      "category": "pc",
-      "model_slug": "dell-optiplex-3060sff",
-      "model_name": "OptiPlex 3060SFF",
-      "chassis_gpu_fit": "low_profile",
-      "model_maker": "Dell",
-      "parsed": {
-        "cpu": "Core i5-8400",
-        "cpu_generation": 8,
-        "memory_gb": 8,
-        "os": "Windows 11 Pro"
-      },
-      "title": "デスクトップ DELL OptiPlex 3060 SFF Core i5-8400 2.8GHz 8GB 256GB(新品NVMeSSD) HDMI/DisplayPort/アナログRGB出力 DVD+-RW Windows11 Pro 小難",
-      "price_yen": 24600,
-      "url": "https://store.shopping.yahoo.co.jp/pon-junkshop/545267793.html",
-      "is_affiliate": false,
-      "condition_rank": null,
-      "condition": "used",
-      "shipping": "設定なし",
-      "shipping_label": "—",
-      "observed_at": "2026-10-02 11:07:14",
-      "price_history": [
-        {
-          "price_yen": 24600,
-          "observed_at": "2026-10-02 11:07:14"
         }
       ]
     },
@@ -19514,6 +19602,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "srepcstore_z08",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i3-9100T",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "storage": "SSD 256GB"
+      },
+      "title": "2020年モデル富士通 ミニデスクトップ PC FUJITSU ESPRIMO Q558/B  Core i3-9100T/USB複数搭載/DVI/DisplayPort/4K HDR対応/Office/Win11Pro /RAM8GB/SSD256GB",
+      "price_yen": 27980,
+      "url": "https://store.shopping.yahoo.co.jp/srepcstore/z08.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-08-24 02:22:45",
+      "price_history": [
+        {
+          "price_yen": 27980,
+          "observed_at": "2026-08-24 02:22:45"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "srepcstore_z248",
       "watch_name": "bare_desktop_for_gpu",
       "spec_id": null,
@@ -19898,7 +20020,7 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
-      "listing_id": "tce-direct_545264403",
+      "listing_id": "tce-direct_545264412",
       "watch_name": "bare_desktop_for_gpu",
       "spec_id": null,
       "shop_id": null,
@@ -19914,9 +20036,9 @@
         "storage": "SSD 256GB",
         "os": "Windows 11 Pro"
       },
-      "title": "デスクトップ EPSON Endeavor AT997-2 Core i3-10100 3.6GHz 8GB 256GB(新品SSD) DVI-D/アナログRGB出力 DVD+-RW Windows11 Pro 64bit 小難",
+      "title": "デスクトップ EPSON Endeavor AT997-2 Core i3-10100 3.6GHz 8GB 256GB(新品SSD) DVI-D/アナログRGB出力 光学不良 Windows11 Pro 64bit 小難",
       "price_yen": 22300,
-      "url": "https://store.shopping.yahoo.co.jp/tce-direct/545264403.html",
+      "url": "https://store.shopping.yahoo.co.jp/tce-direct/545264412.html",
       "is_affiliate": false,
       "condition_rank": null,
       "condition": "used",
@@ -20657,6 +20779,41 @@
         {
           "price_yen": 24400,
           "observed_at": "2026-11-28 23:05:40"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "tce-direct_556262857",
+      "watch_name": "optiplex_3060",
+      "spec_id": "optiplex_3060",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3060micro",
+      "model_name": "OptiPlex 3060MICRO",
+      "chassis_gpu_fit": "no",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-8500T",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "storage": "SSD 256GB",
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3060 Micro Core i5-8500T 2.1GHz 8GB 256GB(SSD) HDMI/DisplayPort出力 Windows11 Pro 64bit 小難",
+      "price_yen": 24400,
+      "url": "https://store.shopping.yahoo.co.jp/tce-direct/556262857.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-11-08 04:06:00",
+      "price_history": [
+        {
+          "price_yen": 24400,
+          "observed_at": "2026-11-08 04:06:00"
         }
       ]
     },
@@ -21492,6 +21649,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "tce-direct_56c255932",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070sff",
+      "model_name": "OptiPlex 3070SFF",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3070 SFF Core i5-9500 3GHz 8GB 256GB(NVMeSSD) HDMI/DisplayPort/アナログRGB出力 DVD-ROM Windows11 Pro 64bit 小難",
+      "price_yen": 28600,
+      "url": "https://store.shopping.yahoo.co.jp/tce-direct/56c255932.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-11-29 23:06:44",
+      "price_history": [
+        {
+          "price_yen": 28600,
+          "observed_at": "2026-11-29 23:06:44"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "tce-direct_con542264690",
       "watch_name": "thinkcentre_m720s",
       "spec_id": "thinkcentre_m720s",
@@ -22095,14 +22286,14 @@
         "os": "Windows 11"
       },
       "title": "今日も当日発送 パソコン MS Office 2024H&amp;B 搭載 デスクトップ PC 富士通 8世代 COREi3 COREi5 メモリ 8GB SSD 240GB Windows11 オフィス Word Excel",
-      "price_yen": 17800,
+      "price_yen": 20800,
       "url": "https://store.shopping.yahoo.co.jp/ugreen-oaplaza/desk-dell990.html",
       "is_affiliate": false,
       "condition_rank": null,
       "condition": "used",
       "shipping": "送料無料",
       "shipping_label": "送料無料",
-      "observed_at": "2026-11-28 11:02:05",
+      "observed_at": "2026-11-29 23:02:07",
       "price_history": [
         {
           "price_yen": 20800,
@@ -22119,6 +22310,10 @@
         {
           "price_yen": 17800,
           "observed_at": "2026-11-28 11:02:05"
+        },
+        {
+          "price_yen": 20800,
+          "observed_at": "2026-11-29 23:02:07"
         }
       ]
     },
