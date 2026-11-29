@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 08:08:47+09:00",
+  "generated_at": "2026-11-29 13:08:46+09:00",
   "correction_url": "https://github.com/junsteen/used-pc-finder-site/issues/new?template=correction.yml",
   "request_queue": {
     "open": [],
@@ -7176,6 +7176,40 @@
         {
           "price_yen": 31960,
           "observed_at": "2026-11-27 11:06:51"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "pceco:10082041",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-9010",
+      "model_name": "OptiPlex 9010",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5",
+        "memory_gb": 8,
+        "storage": "SSD 512GB",
+        "os": "Windows 10"
+      },
+      "title": "中古パソコン 中古 デスクトップパソコン Office付き Windows10モデル SSD 512GB 大容量512GB DVDマルチ 本体のみ 1点もの Windows10 Home DELL OptiPlex 9010 Core i5 8GB 中古 パソコン デスクトップパソコン",
+      "price_yen": 21000,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00rgc0o.2lytqb65.g00rgc0o.2lytrda7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpceco%2Fom5236w26%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpceco%2Fi%2F10082041%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-11-20 04:02:26",
+      "price_history": [
+        {
+          "price_yen": 21000,
+          "observed_at": "2026-11-20 04:02:26"
         }
       ]
     },
@@ -18652,6 +18686,43 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "risemark_96851",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": "endeavor_na520e",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "endeavor-na520e",
+      "model_name": "Endeavor NA520E",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "エプソンダイレクト",
+      "parsed": {
+        "cpu": "Core i5-8265U",
+        "cpu_generation": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "EPSON Endeavor NA520E【M.2 SSD搭載】　Core i5 8265U　【Windows11 Pro】 ／充電可／Wi-Fi／長期保証 [96851]",
+      "price_yen": 16830,
+      "url": "https://store.shopping.yahoo.co.jp/risemark/96851.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-28 04:02:11",
+      "price_history": [
+        {
+          "price_yen": 17820,
+          "observed_at": "2026-11-10 04:02:33"
+        },
+        {
+          "price_yen": 16830,
+          "observed_at": "2026-11-28 04:02:11"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "risemark_97154",
       "watch_name": "bare_desktop_for_gpu",
       "spec_id": null,
@@ -18679,6 +18750,81 @@
         {
           "price_yen": 18810,
           "observed_at": "2026-11-08 04:02:27"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "risemark_97374",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070",
+      "model_name": "OptiPlex 3070",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500",
+        "cpu_generation": 9,
+        "os": "Windows 11 Pro"
+      },
+      "title": "DELL OptiPlex 3070【M.2 SSD搭載】　Core i5 9500　【Windows11 Pro】MS 365 Office Web／スリム型／USB3.0／HDMI／長期保証 [97374]",
+      "price_yen": 25460,
+      "url": "https://store.shopping.yahoo.co.jp/risemark/97374.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-29 04:06:38",
+      "price_history": [
+        {
+          "price_yen": 26800,
+          "observed_at": "2026-09-25 11:07:48"
+        },
+        {
+          "price_yen": 25460,
+          "observed_at": "2026-11-29 04:06:38"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "risemark_97375",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070",
+      "model_name": "OptiPlex 3070",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500",
+        "cpu_generation": 9,
+        "memory_gb": 12,
+        "os": "Windows 11 Pro"
+      },
+      "title": "DELL OptiPlex 3070【M.2 SSD搭載】　Core i5 9500　12GBメモリ　【Windows11 Pro】 ／スリム型／長期保証 [97375]",
+      "price_yen": 28310,
+      "url": "https://store.shopping.yahoo.co.jp/risemark/97375.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-29 04:06:38",
+      "price_history": [
+        {
+          "price_yen": 29800,
+          "observed_at": "2026-09-25 11:07:48"
+        },
+        {
+          "price_yen": 28310,
+          "observed_at": "2026-11-29 04:06:38"
         }
       ]
     },
@@ -19721,6 +19867,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "system0799jp_3070-i58g-ssd128ghdd500g-11-d",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070",
+      "model_name": "OptiPlex 3070",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "storage": "SSD 128GB + HDD 500GB"
+      },
+      "title": "DELL Optiplex 3070 Core i5-9500 8GB SSD128GB+HDD500GB Win11 Pro 64Bit [1936]",
+      "price_yen": 27800,
+      "url": "https://store.shopping.yahoo.co.jp/system0799jp/3070-i58g-ssd128ghdd500g-11-d.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-11-08 04:07:03",
+      "price_history": [
+        {
+          "price_yen": 27800,
+          "observed_at": "2026-11-08 04:07:03"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "tce-direct_541260804",
       "watch_name": "thinkcentre_m720e",
       "spec_id": "thinkcentre_m720e",
@@ -20437,6 +20617,41 @@
       "title": "デスクトップ DELL OptiPlex 3060 SFF Core i5-8400 2.8GHz 8GB 256GB(SSD) HDMI/DisplayPort/アナログRGB出力 DVD-ROM Windows11 Pro 64bit",
       "price_yen": 25000,
       "url": "https://store.shopping.yahoo.co.jp/tce-direct/554265826.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-09-18 23:07:26",
+      "price_history": [
+        {
+          "price_yen": 25000,
+          "observed_at": "2026-09-18 23:07:26"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "tce-direct_554265831",
+      "watch_name": "optiplex_3060",
+      "spec_id": "optiplex_3060",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3060sff",
+      "model_name": "OptiPlex 3060SFF",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-8400",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "storage": "SSD 256GB",
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3060 SFF Core i5-8400 2.8GHz 8GB 256GB(SSD) HDMI/DisplayPort/アナログRGB出力 DVD+-RW Windows11 Pro 64bit",
+      "price_yen": 25000,
+      "url": "https://store.shopping.yahoo.co.jp/tce-direct/554265831.html",
       "is_affiliate": false,
       "condition_rank": null,
       "condition": "used",
