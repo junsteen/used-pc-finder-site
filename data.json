@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 08:08:50+09:00",
+  "generated_at": "2026-12-10 13:08:52+09:00",
   "correction_url": "https://github.com/junsteen/used-pc-finder-site/issues/new?template=correction.yml",
   "request_queue": {
     "open": [],
@@ -6550,6 +6550,38 @@
     {
       "source": "rakuten",
       "source_label": "楽天市場",
+      "listing_id": "pcdepot:10066699",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "memory_gb": 64,
+        "gpu": "RTX 5080"
+      },
+      "title": "【アウトレット】ASUS ROG Strix SCAR 18 G835 G835LW-U9R5080（Core Ultra 9 275HX・64GB・2TB SSD・RTX 5080搭載）[オフブラック]",
+      "price_yen": 599800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pajco.2lytq943.g00pajco.2lytra3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpcdepot%2F201999154749216%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpcdepot%2Fi%2F10066699%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-11-27 04:00:05",
+      "price_history": [
+        {
+          "price_yen": 599800,
+          "observed_at": "2026-11-27 04:00:05"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
       "listing_id": "pceco:10082678",
       "watch_name": "optiplex_3060",
       "spec_id": "optiplex_3060",
@@ -6614,6 +6646,40 @@
         {
           "price_yen": 29999,
           "observed_at": "2026-12-09 10:22:59"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "pckujira:10263504",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-9010",
+      "model_name": "OptiPlex 9010",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5",
+        "memory_gb": 8,
+        "storage": "SSD 512GB",
+        "os": "Windows 10"
+      },
+      "title": "【12/10 23:59までエントリーでポイント8倍！】 中古パソコン 中古 デスクトップパソコン Office付き Windows10モデル SSD 512GB 大容量512GB DVDマルチ 本体のみ 1点もの Windows10 Home DELL OptiPlex 9010 Core i5 8GB 中古 パソコン デスクトップパソコン",
+      "price_yen": 21000,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qk4wo.2lytqc63.g00qk4wo.2lytrf6c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpckujira%2Fom5236w26%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpckujira%2Fi%2F10263504%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-11-20 04:02:26",
+      "price_history": [
+        {
+          "price_yen": 21000,
+          "observed_at": "2026-11-20 04:02:26"
         }
       ]
     },
@@ -6840,6 +6906,41 @@
     {
       "source": "rakuten",
       "source_label": "楽天市場",
+      "listing_id": "recyclepcseiwa:10000047",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3050",
+      "model_name": "OptiPlex 3050",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5（第6世代）",
+        "cpu_generation": 6,
+        "memory_gb": 8,
+        "storage": "HDD 500GB",
+        "os": "Windows 11"
+      },
+      "title": "DELL OptiPlex 3050 デル 第6世代Corei5 メモリ8GB HDD500GB DVDROM デスクトップ 中古パソコン Windows11対応 パソコン 本体 デスクトップPC デスクトップ 中古PC デスクトップパソコン PC本体 PC Windows10 中古デスクトップパソコン 中古 あす楽 中古品",
+      "price_yen": 15800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8aao.2lytq7c8.g00u8aao.2lytr07d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecyclepcseiwa%2F3050i5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frecyclepcseiwa%2Fi%2F10000047%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-09-29 04:02:15",
+      "price_history": [
+        {
+          "price_yen": 15800,
+          "observed_at": "2026-09-29 04:02:15"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
       "listing_id": "ruitasu-r:10009908",
       "watch_name": "thinkcentre_m720e",
       "spec_id": "thinkcentre_m720e",
@@ -7008,6 +7109,40 @@
         {
           "price_yen": 13800,
           "observed_at": "2026-09-12 13:44:04"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "store-lifestyle:10000374",
+      "watch_name": "optiplex_3060",
+      "spec_id": "optiplex_3060",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3060sff",
+      "model_name": "OptiPlex 3060SFF",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5（第8世代）",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "DELL OptiPlex 3060 SFF 第八世代Core-i5 RAM:8GB Nvme SSD:256GB Windows11 Pro 64bit HDMI ドライブ DVD DP USB3.0 中古パソコン デスクトップPC デル 省スペース Win11",
+      "price_yen": 25000,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00u6nio.2lytq930.g00u6nio.2lytr066/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstore-lifestyle%2Fdt-dell-3060sff-i5-8-256-w11%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstore-lifestyle%2Fi%2F10000374%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料別",
+      "shipping_label": "送料別",
+      "observed_at": "2026-12-10 04:05:41",
+      "price_history": [
+        {
+          "price_yen": 25000,
+          "observed_at": "2026-12-10 04:05:41"
         }
       ]
     },
@@ -8810,6 +8945,46 @@
         {
           "price_yen": 540600,
           "observed_at": "2026-12-05 11:00:06"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "buxton-web_i129kf-g508n-m",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i9-12900KF",
+        "cpu_generation": 12,
+        "memory_gb": 32,
+        "storage": "SSD 1TB",
+        "gpu": "RTX 5080",
+        "vram_gb": 32
+      },
+      "title": "ゲーミングPC RTX5080 Core i9-12900KF メモリ32GB SSD1TB Z790 240mm水冷 BTO デスクトップ",
+      "price_yen": 612000,
+      "url": "https://store.shopping.yahoo.co.jp/buxton-web/i129kf-g508n-m.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-12-10 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 596500,
+          "observed_at": "2026-11-20 04:00:07"
+        },
+        {
+          "price_yen": 612000,
+          "observed_at": "2026-12-10 04:00:06"
         }
       ]
     },
@@ -12874,6 +13049,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "junkworld-premium_1235837",
+      "watch_name": "thinkcentre_m720q",
+      "spec_id": "thinkcentre_m720q",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "lenovo-thinkcentre-m720q",
+      "model_name": "ThinkCentre M720q",
+      "chassis_gpu_fit": "no",
+      "model_maker": "Lenovo",
+      "parsed": {
+        "cpu": "Core i5（第8世代）",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "os": "Windows 11"
+      },
+      "title": "6ヶ月保証 lenovo ThinkCentre M720q デスクトップパソコン 第8世代 Core i5 超小型デスク 単体 Windows11 64bit HDMI メモリ8GB 高速 SSD 中古 1235837",
+      "price_yen": 26800,
+      "url": "https://store.shopping.yahoo.co.jp/junkworld-premium/1235837.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-10-01 11:05:10",
+      "price_history": [
+        {
+          "price_yen": 26800,
+          "observed_at": "2026-10-01 11:05:10"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "junkworld-premium_1235838",
       "watch_name": "thinkcentre_m720q",
       "spec_id": "thinkcentre_m720q",
@@ -16668,6 +16877,74 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "pon-junkshop_54a269311",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070micro",
+      "model_name": "OptiPlex 3070MICRO",
+      "chassis_gpu_fit": "no",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500T",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3070 Micro Core i5-9500T 2.2GHz 8GB 256GB(NVMeSSD) HDMI/DisplayPort/アナログRGB出力 Windows11 Pro 64bit 小難",
+      "price_yen": 25700,
+      "url": "https://store.shopping.yahoo.co.jp/pon-junkshop/54a269311.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-12-05 04:22:43",
+      "price_history": [
+        {
+          "price_yen": 25700,
+          "observed_at": "2026-12-05 04:22:43"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "pon-junkshop_54a269330",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070micro",
+      "model_name": "OptiPlex 3070MICRO",
+      "chassis_gpu_fit": "no",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500T",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3070 Micro Core i5-9500T 2.2GHz 8GB 256GB(NVMeSSD) HDMI/DisplayPort/アナログRGB出力 Windows11 Pro 64bit 小難",
+      "price_yen": 27900,
+      "url": "https://store.shopping.yahoo.co.jp/pon-junkshop/54a269330.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-12-05 04:22:43",
+      "price_history": [
+        {
+          "price_yen": 27900,
+          "observed_at": "2026-12-05 04:22:43"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "pon-junkshop_54b255542",
       "watch_name": "thinkcentre_m720s",
       "spec_id": "thinkcentre_m720s",
@@ -18102,6 +18379,76 @@
         {
           "price_yen": 18810,
           "observed_at": "2026-12-09 11:02:09"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "sas-store_mke31b-3",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i3-8100",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "storage": "HDD 500GB",
+        "os": "Windows 11"
+      },
+      "title": "中古パソコン デスクトップ NEC Mate MKLシリーズ Windows11 Office付 第8世代 Core i3 8100 メモリ8GB HDD500GB DVDROM",
+      "price_yen": 11800,
+      "url": "https://store.shopping.yahoo.co.jp/sas-store/mke31b-3.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-12-10 04:02:11",
+      "price_history": [
+        {
+          "price_yen": 11800,
+          "observed_at": "2026-12-10 04:02:11"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "sas-store_mkl",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i3-9100",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "storage": "HDD 500GB",
+        "os": "Windows 11"
+      },
+      "title": "中古パソコン デスクトップ NEC Mate MKLシリーズ Windows11 Office付 第9世代 Core i3 9100 メモリ8GB HDD500GB DVDROM Type-C",
+      "price_yen": 12800,
+      "url": "https://store.shopping.yahoo.co.jp/sas-store/mkl.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-12-10 04:02:11",
+      "price_history": [
+        {
+          "price_yen": 12800,
+          "observed_at": "2026-12-10 04:02:11"
         }
       ]
     },
@@ -22599,7 +22946,7 @@
     {
       "source": "combo",
       "source_label": "組み合わせ（2店）",
-      "listing_id": "yahoo_shopping:jyohokaikan-ys_dt-260923-mkl36b5-i3-9gen-s+yahoo_shopping:janpara_232010226-232",
+      "listing_id": "yahoo_shopping:sas-store_mke31b-3+yahoo_shopping:janpara_232010226-232",
       "watch_name": "rtx3060_12gb_pc",
       "spec_id": "geforce_rtx3060_12gb",
       "shop_id": null,
@@ -22609,29 +22956,29 @@
       "chassis_gpu_fit": "unknown",
       "model_maker": null,
       "parsed": {
-        "cpu": "Core i3-9100",
-        "cpu_generation": 9,
+        "cpu": "Core i3-8100",
+        "cpu_generation": 8,
         "memory_gb": 8,
-        "storage": "SSD 128GB",
+        "storage": "HDD 500GB",
         "os": "Windows 11",
         "gpu": "GeForce RTX 3060 12GB",
         "vram_gb": 12
       },
-      "title": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証 ＋ 【中古】MSI GeForce RTX 3060 VENTUS 2X 12G RTX3060(LHR)/12GB(GDDR6)【大須アメ横】保証期間１週間",
-      "price_yen": 42960,
-      "url": "https://store.shopping.yahoo.co.jp/jyohokaikan-ys/dt-260923-mkl36b5-i3-9gen-s.html",
+      "title": "中古パソコン デスクトップ NEC Mate MKLシリーズ Windows11 Office付 第8世代 Core i3 8100 メモリ8GB HDD500GB DVDROM ＋ 【中古】MSI GeForce RTX 3060 VENTUS 2X 12G RTX3060(LHR)/12GB(GDDR6)【大須アメ横】保証期間１週間",
+      "price_yen": 42780,
+      "url": "https://store.shopping.yahoo.co.jp/sas-store/mke31b-3.html",
       "is_affiliate": false,
       "condition": "used",
       "condition_rank": null,
       "shipping": null,
       "shipping_label": "—",
-      "observed_at": "2026-09-30 14:53:02",
+      "observed_at": "2026-12-10 04:02:11",
       "price_history": [],
       "combo": {
         "base": {
-          "title": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証",
-          "price_yen": 11980,
-          "url": "https://store.shopping.yahoo.co.jp/jyohokaikan-ys/dt-260923-mkl36b5-i3-9gen-s.html",
+          "title": "中古パソコン デスクトップ NEC Mate MKLシリーズ Windows11 Office付 第8世代 Core i3 8100 メモリ8GB HDD500GB DVDROM",
+          "price_yen": 11800,
+          "url": "https://store.shopping.yahoo.co.jp/sas-store/mke31b-3.html",
           "source_label": "Yahoo!ショッピング",
           "chassis": "不明",
           "gpu_fit": "unknown"
@@ -22648,7 +22995,7 @@
     {
       "source": "combo",
       "source_label": "組み合わせ（2店）",
-      "listing_id": "yahoo_shopping:jyohokaikan-ys_dt-260923-mkl36b5-i3-9gen-s+yahoo_shopping:janpara_67697744-67",
+      "listing_id": "yahoo_shopping:sas-store_mke31b-3+yahoo_shopping:janpara_67697744-67",
       "watch_name": "bonsai_gpu_pc",
       "spec_id": "geforce_rtx4060ti_16gb",
       "shop_id": null,
@@ -22658,29 +23005,29 @@
       "chassis_gpu_fit": "unknown",
       "model_maker": null,
       "parsed": {
-        "cpu": "Core i3-9100",
-        "cpu_generation": 9,
+        "cpu": "Core i3-8100",
+        "cpu_generation": 8,
         "memory_gb": 8,
-        "storage": "SSD 128GB",
+        "storage": "HDD 500GB",
         "os": "Windows 11",
         "gpu": "GeForce RTX 4060 Ti 16GB",
         "vram_gb": 16
       },
-      "title": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証 ＋ 【中古】Inno3D GeForce RTX 4060 Ti 16GB TWIN X2 OC N406T2-16D6X-178055N RTX4060Ti/16GB(GDDR6)【秋葉2号】保証期間１週間",
-      "price_yen": 111960,
-      "url": "https://store.shopping.yahoo.co.jp/jyohokaikan-ys/dt-260923-mkl36b5-i3-9gen-s.html",
+      "title": "中古パソコン デスクトップ NEC Mate MKLシリーズ Windows11 Office付 第8世代 Core i3 8100 メモリ8GB HDD500GB DVDROM ＋ 【中古】Inno3D GeForce RTX 4060 Ti 16GB TWIN X2 OC N406T2-16D6X-178055N RTX4060Ti/16GB(GDDR6)【秋葉2号】保証期間１週間",
+      "price_yen": 111780,
+      "url": "https://store.shopping.yahoo.co.jp/sas-store/mke31b-3.html",
       "is_affiliate": false,
       "condition": "used",
       "condition_rank": null,
       "shipping": null,
       "shipping_label": "—",
-      "observed_at": "2026-09-30 14:53:02",
+      "observed_at": "2026-12-10 04:02:11",
       "price_history": [],
       "combo": {
         "base": {
-          "title": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証",
-          "price_yen": 11980,
-          "url": "https://store.shopping.yahoo.co.jp/jyohokaikan-ys/dt-260923-mkl36b5-i3-9gen-s.html",
+          "title": "中古パソコン デスクトップ NEC Mate MKLシリーズ Windows11 Office付 第8世代 Core i3 8100 メモリ8GB HDD500GB DVDROM",
+          "price_yen": 11800,
+          "url": "https://store.shopping.yahoo.co.jp/sas-store/mke31b-3.html",
           "source_label": "Yahoo!ショッピング",
           "chassis": "不明",
           "gpu_fit": "unknown"
