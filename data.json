@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 08:08:40+09:00",
+  "generated_at": "2026-12-27 13:08:42+09:00",
   "correction_url": "https://github.com/junsteen/used-pc-finder-site/issues/new?template=correction.yml",
   "request_queue": {
     "open": [],
@@ -2251,6 +2251,41 @@
         {
           "price_yen": 27800,
           "observed_at": "2026-12-09 01:22:05"
+        }
+      ]
+    },
+    {
+      "source": "dospara",
+      "source_label": "ドスパラ",
+      "listing_id": "IC699388",
+      "watch_name": "rtx3060_12gb_pc",
+      "spec_id": "geforce_rtx3060_12gb",
+      "shop_id": "dospara",
+      "category": "pc",
+      "model_slug": "galleria-rm5c-r36",
+      "model_name": "GALLERIA RM5C-R36",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "サードウェーブ",
+      "parsed": {
+        "cpu": "Ryzen 5 3600",
+        "memory_gb": 16,
+        "storage": "SSD 1TB + HDD 2TB",
+        "gpu": "RTX 3060",
+        "vram_gb": 12
+      },
+      "title": "中古  THIRDWAVE GALLERIA RM5C-R36 (AMD Ryzen 5 3600 /16GB/RTX3060 12GB/SSD 1TB+HDD 2TB/-/Win 11 Home/-) 4760001955",
+      "price_yen": 86900,
+      "url": "https://www.dospara.co.jp/SBR1391/IC699388.html",
+      "is_affiliate": false,
+      "condition_rank": "C:並品",
+      "condition": "used",
+      "shipping": null,
+      "shipping_label": "—",
+      "observed_at": "2026-12-27 04:01:42",
+      "price_history": [
+        {
+          "price_yen": 86900,
+          "observed_at": "2026-12-27 04:01:42"
         }
       ]
     },
@@ -6114,6 +6149,322 @@
         {
           "price_yen": 19800,
           "observed_at": "2026-12-23 23:16:40"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000281",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 9 9950x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen9 9950x ／ RTX5080 16GB ウッドデザイン ゲーミングPC Windows 11 SSD・メモリ 選択式 ブラック 黒",
+      "price_yen": 678800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00279%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000281%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 664800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 667800,
+          "observed_at": "2026-11-22 04:00:06"
+        },
+        {
+          "price_yen": 678800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000288",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 9800x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen7 9800x3D ／ RTX5080 16GB ガラス2面ATX ゲーミングPC Windows 11 SSD・メモリ 選択式 簡易水冷 360mm ホワイト 白",
+      "price_yen": 681800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00207%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000288%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 649800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 609800,
+          "observed_at": "2026-10-02 04:00:07"
+        },
+        {
+          "price_yen": 681800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000293",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 9800x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen7 9800x3D ／ RTX5080 16GB ガラス2面ATX ゲーミングPC Windows 11 SSD・メモリ 選択式 簡易水冷 360mm ブラック 黒",
+      "price_yen": 634800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00209%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000293%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 595800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 634800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000297",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 9 9950x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen9 9950x3D ／ RTX5080 16GB ウッドデザイン ゲーミングPC Windows 11 SSD・メモリ 選択式 ブラック 黒",
+      "price_yen": 698800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00288%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000297%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 669800,
+          "observed_at": "2026-09-21 11:00:05"
+        },
+        {
+          "price_yen": 687800,
+          "observed_at": "2026-11-22 04:00:06"
+        },
+        {
+          "price_yen": 698800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000303",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 9 9950x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen9 9950x ／ RTX5080 16GB ガラス2面ATX ゲーミングPC Windows 11 SSD・メモリ 選択式 簡易水冷 360mm ブラック 黒",
+      "price_yen": 673800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00213%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000303%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 651800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 673800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000308",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 9 9950x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen9 9950x3D ／ RTX5080 16GB ガラス2面ATX ゲーミングPC Windows 11 SSD・メモリ 選択式 簡易水冷 360mm ブラック 黒",
+      "price_yen": 693800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00216%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000308%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 656800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 693800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000309",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 7800x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen7 7800x3D ／ RTX5080 16GB ガラス2面ATX ゲーミングPC Windows 11 SSD・メモリ 選択式 簡易水冷 360mm ホワイト 白",
+      "price_yen": 655800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00218%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000309%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 630800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 655800,
+          "observed_at": "2026-12-27 04:00:06"
+        }
+      ]
+    },
+    {
+      "source": "rakuten",
+      "source_label": "楽天市場",
+      "listing_id": "smo-lab:10000310",
+      "watch_name": "rtx5080_pc",
+      "spec_id": "geforce_rtx5080",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Ryzen 7 7800x",
+        "os": "Windows 11",
+        "gpu": "RTX 5080",
+        "vram_gb": 16
+      },
+      "title": "AMD Ryzen7 7800x3D ／ RTX5080 16GB ガラス2面ATX ゲーミングPC Windows 11 SSD・メモリ 選択式 簡易水冷 360mm ブラック 黒",
+      "price_yen": 608800,
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ur6fo.2lytq899.g00ur6fo.2lytr1d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmo-lab%2Fg00219%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmo-lab%2Fi%2F10000310%2F&rafcid=wsc_i_is_208d45dd-92bc-4761-9bd9-93a5d026199a",
+      "is_affiliate": true,
+      "condition_rank": null,
+      "condition": "new",
+      "shipping": "送料込み",
+      "shipping_label": "送料込み",
+      "observed_at": "2026-12-27 04:00:06",
+      "price_history": [
+        {
+          "price_yen": 576800,
+          "observed_at": "2026-09-21 11:00:06"
+        },
+        {
+          "price_yen": 608800,
+          "observed_at": "2026-12-27 04:00:06"
         }
       ]
     },
@@ -13251,6 +13602,74 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "junkworld-webshop_1243123",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i5（第9世代）",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11"
+      },
+      "title": "デスクトップパソコン lenovo ThinkCentre V530S-071CR 中古 2018年モデル 単体 Windows11 64bit 第9世代 Core i5 メモリ8GB 高速 SSD 1243123",
+      "price_yen": 26800,
+      "url": "https://store.shopping.yahoo.co.jp/junkworld-webshop/1243123.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-09-23 23:02:23",
+      "price_history": [
+        {
+          "price_yen": 26800,
+          "observed_at": "2026-09-23 23:02:23"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "junkworld-webshop_1243125",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": null,
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": null,
+      "model_name": null,
+      "chassis_gpu_fit": "unknown",
+      "model_maker": null,
+      "parsed": {
+        "cpu": "Core i5（第9世代）",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11"
+      },
+      "title": "デスクトップパソコン lenovo ThinkCentre V530S-071CR 中古 2018年モデル 単体 Windows11 64bit 第9世代 Core i5 メモリ8GB 高速 SSD 1243125",
+      "price_yen": 26800,
+      "url": "https://store.shopping.yahoo.co.jp/junkworld-webshop/1243125.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-08 04:02:21",
+      "price_history": [
+        {
+          "price_yen": 26800,
+          "observed_at": "2026-11-08 04:02:21"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "junkworld-webshop_1243369",
       "watch_name": "thinkcentre_m720q",
       "spec_id": "thinkcentre_m720q",
@@ -15403,6 +15822,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "pon-junkshop_54a269311",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070micro",
+      "model_name": "OptiPlex 3070MICRO",
+      "chassis_gpu_fit": "no",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500T",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3070 Micro Core i5-9500T 2.2GHz 8GB 256GB(NVMeSSD) HDMI/DisplayPort/アナログRGB出力 Windows11 Pro 64bit 小難",
+      "price_yen": 25700,
+      "url": "https://store.shopping.yahoo.co.jp/pon-junkshop/54a269311.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-12-05 04:22:43",
+      "price_history": [
+        {
+          "price_yen": 25700,
+          "observed_at": "2026-12-05 04:22:43"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "pon-junkshop_54b255542",
       "watch_name": "thinkcentre_m720s",
       "spec_id": "thinkcentre_m720s",
@@ -15640,6 +16093,41 @@
         {
           "price_yen": 16400,
           "observed_at": "2026-10-09 11:02:49"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "pon-junkshop_554267893",
+      "watch_name": "thinkcentre_m720s",
+      "spec_id": "thinkcentre_m720s",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "lenovo-thinkcentre-m720s",
+      "model_name": "ThinkCentre M720s",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Lenovo",
+      "parsed": {
+        "cpu": "Core i3-8100",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "storage": "SSD 256GB",
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ Lenovo ThinkCentre M720s SFF Core i3-8100 3.6GHz 8GB 256GB(新品SSD) DisplayPort x2/アナログRGB出力 DVD-ROM Windows11 Pro 64bit",
+      "price_yen": 15300,
+      "url": "https://store.shopping.yahoo.co.jp/pon-junkshop/554267893.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-10-09 11:06:28",
+      "price_history": [
+        {
+          "price_yen": 15300,
+          "observed_at": "2026-10-09 11:06:28"
         }
       ]
     },
@@ -16676,6 +17164,43 @@
         {
           "price_yen": 12870,
           "observed_at": "2026-12-23 23:17:11"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "risemark_96851",
+      "watch_name": "bare_desktop_for_gpu",
+      "spec_id": "endeavor_na520e",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "endeavor-na520e",
+      "model_name": "Endeavor NA520E",
+      "chassis_gpu_fit": "unknown",
+      "model_maker": "エプソンダイレクト",
+      "parsed": {
+        "cpu": "Core i5-8265U",
+        "cpu_generation": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "EPSON Endeavor NA520E【M.2 SSD搭載】　Core i5 8265U　【Windows11 Pro】 ／充電可／Wi-Fi／長期保証 [96851]",
+      "price_yen": 16830,
+      "url": "https://store.shopping.yahoo.co.jp/risemark/96851.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "送料無料",
+      "shipping_label": "送料無料",
+      "observed_at": "2026-11-28 04:02:11",
+      "price_history": [
+        {
+          "price_yen": 17820,
+          "observed_at": "2026-11-10 04:02:33"
+        },
+        {
+          "price_yen": 16830,
+          "observed_at": "2026-11-28 04:02:11"
         }
       ]
     },
@@ -18355,6 +18880,40 @@
     {
       "source": "yahoo_shopping",
       "source_label": "Yahoo!ショッピング",
+      "listing_id": "tce-direct_54a269311",
+      "watch_name": "optiplex_3070",
+      "spec_id": "optiplex_3070",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3070micro",
+      "model_name": "OptiPlex 3070MICRO",
+      "chassis_gpu_fit": "no",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-9500T",
+        "cpu_generation": 9,
+        "memory_gb": 8,
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3070 Micro Core i5-9500T 2.2GHz 8GB 256GB(NVMeSSD) HDMI/DisplayPort/アナログRGB出力 Windows11 Pro 64bit 小難",
+      "price_yen": 24400,
+      "url": "https://store.shopping.yahoo.co.jp/tce-direct/54a269311.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-12-05 04:22:43",
+      "price_history": [
+        {
+          "price_yen": 24400,
+          "observed_at": "2026-12-05 04:22:43"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
       "listing_id": "tce-direct_54b255542",
       "watch_name": "thinkcentre_m720s",
       "spec_id": "thinkcentre_m720s",
@@ -19530,6 +20089,41 @@
         {
           "price_yen": 19200,
           "observed_at": "2026-08-22 17:53:19"
+        }
+      ]
+    },
+    {
+      "source": "yahoo_shopping",
+      "source_label": "Yahoo!ショッピング",
+      "listing_id": "tce-direct_55c253602",
+      "watch_name": "optiplex_3060",
+      "spec_id": "optiplex_3060",
+      "shop_id": null,
+      "category": "pc",
+      "model_slug": "dell-optiplex-3060sff",
+      "model_name": "OptiPlex 3060SFF",
+      "chassis_gpu_fit": "low_profile",
+      "model_maker": "Dell",
+      "parsed": {
+        "cpu": "Core i5-8400",
+        "cpu_generation": 8,
+        "memory_gb": 8,
+        "storage": "SSD 256GB",
+        "os": "Windows 11 Pro"
+      },
+      "title": "デスクトップ DELL OptiPlex 3060 SFF Core i5-8400 2.8GHz 8GB 256GB(SSD) HDMI/DisplayPort/アナログRGB出力 DVD+-RW Windows11 Pro 64bit 小難",
+      "price_yen": 22300,
+      "url": "https://store.shopping.yahoo.co.jp/tce-direct/55c253602.html",
+      "is_affiliate": false,
+      "condition_rank": null,
+      "condition": "used",
+      "shipping": "設定なし",
+      "shipping_label": "—",
+      "observed_at": "2026-10-14 04:07:07",
+      "price_history": [
+        {
+          "price_yen": 22300,
+          "observed_at": "2026-10-14 04:07:07"
         }
       ]
     },
